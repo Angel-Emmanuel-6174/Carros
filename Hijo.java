@@ -6,7 +6,7 @@ public class Hijo extends Padre {
         this.cilindrada = cilindrada;
     }
     @Override
-    public mostrarInfo(){
+    public void mostrarInfo(){
         System.out.println("MARCA: "+this.marca); 
         System.out.println("MODELO: "+this.modelo);
         System.out.println("VELOCIDAD MAXIMA: "+this.velMax);
