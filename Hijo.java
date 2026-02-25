@@ -5,4 +5,12 @@ public class Hijo extends Padre {
         super(marca,modelo,velMax);
         this.cilindrada = cilindrada;
     }
+    @Override
+    public mostrarInfo(){
+        System.out.println("MARCA: "+this.marca); 
+        System.out.println("MODELO: "+this.modelo);
+        System.out.println("VELOCIDAD MAXIMA: "+this.velMax);
+        System.out.println("CILINDRADA: "+this.cilindrada);
+
+    }
 }
